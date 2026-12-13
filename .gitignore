@@ -1,0 +1,16 @@
+*.txt
+*.ini
+.claude
+
+/Extend/*
+/Scripts/*
+
+!/Scripts/Exemples/
+!/Scripts/Tools/
+!/Scripts/Multi-Launcher/
+# Exclude personal scripts
+/Scripts/*
+!/Scripts/.gitkeep
+
+# Exclude large Pathfinder map archive
+/API/Plugins/Pathfinder/maps.rar
